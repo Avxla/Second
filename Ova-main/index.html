@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>OVA - Conversión de Unidades</title>
+  <style>
+    :root{--accent:#2b6cb0;
+    --bg:#0f1721;
+    --card:#0b1220;
+    --muted:#94a3b8;
+    --glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+     margin:0;
+     background:linear-gradient(180deg,#071025 0%, #081526 100%);
+     color:#e6eef8;
+     line-height:1.45}
+    .container{max-width:1000px;
+    margin:28px auto;
+    padding:24px}
+    header{display:flex;
+    gap:16px;
+    align-items:center}
+    .logo{width:64px;
+        height:64px;
+        border-radius:12px;
+        background:linear-gradient(135deg,var(--accent),#0ea5a6);
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        box-shadow:0 6px 20px rgba(2,6,23,.6)}
+    .logo h1{font-size:20px;
+        margin:0}
+    h1.title{font-size:1.6rem;
+        margin:0}
+    p.lead{color:var(--muted);
+        margin-top:6px}
+    nav.topnav{display:flex;
+        position: sticky;
+        top: 0;
+        background: var(--bg);
+        padding: 12px 0;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        overflow-x: auto;
+        gap:8px;
+        margin-top:18px;
+        flex-wrap:wrap}
+    nav.topnav a{background:var(--glass);
+        padding:8px 12px;
+        border-radius:8px;
+        color:inherit;
+        text-decoration:none;
+        font-weight:600;
+        border:1px solid rgba(255,255,255,0.03)}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+        padding:18px;
+        border-radius:12px;
+        border:1px solid rgba(255,255,255,0.03);
+        margin-top:16px}
+    h2{margin:0 0 8px 0}
+    .small{font-size:.95rem;
+        color:var(--muted)}
+    ul,ol{margin:8px 0 0 18px}
+    .example{background:rgba(255,255,255,0.02);
+        padding:12px;
+        border-radius:8px;
+        margin-top:10px;
+        border:1px dashed rgba(255,255,255,0.03)}
+    footer{
+        margin-top:20px;
+        color:var(--muted);
+        font-size:.9rem;
+        text-align:center
+    }
+     table {
+      border-collapse: collapse;
+      width: 80%;
+      margin: auto;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    th, td {
+      border: 1px solid #999;
+      padding: 8px 12px;
+      text-align: center;
+    }
+    th {
+      background: #2b6cb0;
+      color: #ffffff;
+    }
+    td {
+      color:rgba(36, 36, 36, 0.801);
+    }
+    tr:nth-child(even) {
+      background: #f0f8ff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12h18M12 3v18" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div>
+        <a href="index2.html">Ir a Estados de la Materia</a>
+        <h1 class="title">OVA — Conversión de Unidades</h1>
+        <p class="lead">Masa · Volumen · Tiempo · Temperatura · Longitud</p>
+      </div>
+    </header>
+
+    <nav class="topnav" aria-label="navegación OVA">
+      <a href="#intro">Introducción</a>
+      <a href="#masa">Masa</a>
+      <a href="#volumen">Volumen</a>
+      <a href="#tiempo">Tiempo</a>
+      <a href="#temperatura">Temperatura</a>
+      <a href="#longitud">Longitud</a>
+      <a href="#actividades">Actividades</a>
+    </nav>
+
+    <main>
+      <section id="intro" class="card">
+        <h2>Introducción</h2>
+        <p>La conversión de unidades es el procedimiento mediante el cual una misma magnitud física se expresa en diferentes unidades de medida pertenecientes al mismo o a distintos sistemas de unidades. Su finalidad es garantizar la coherencia, la precisión y la universalidad en el tratamiento de datos científicos, técnicos y cotidianos.</p>
+      </section>
+      <section id="masa" class="card">
+        <h2>Masa</h2>
+        <p><strong>Definición:</strong> La masa es una magnitud física fundamental que mide la cantidad de materia que posee un cuerpo. Se asocia con la resistencia que dicho cuerpo ofrece a cambiar su estado de movimiento cuando se le aplica una fuerza (inercia) y con la intensidad de la interacción gravitatoria que experimenta. En el Sistema Internacional de Unidades (SI), la unidad de masa es el. <em>kilogramo (kg)</em>.</p>
+        <p><strong>Relaciones:</strong>   <table>
+    <caption>Unidades de masa expresadas en gramos</caption>
+    <thead>
+      <tr>
+        <th>Unidad</th>
+        <th>Símbolo</th>
+        <th>Equivalencia en gramos</th>
+        <th>Ejemplo de uso</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Tonelada</td>
+        <td>t</td>
+        <td>1 000 000 g</td>
+        <td>Carga de un camión</td>
+      </tr>
+      <tr>
+        <td>Kilogramo</td>
+        <td>kg</td>
+        <td>1 000 g</td>
+        <td>Una bolsa de azúcar (~1 kg)</td>
+      </tr>
+      <tr>
+        <td>Hectogramo</td>
+        <td>hg</td>
+        <td>100 g</td>
+        <td>Un paquete de galletas (~1 hg)</td>
+      </tr>
+      <tr>
+        <td>Decagramo</td>
+        <td>dag</td>
+        <td>10 g</td>
+        <td>Una cucharada de azúcar</td>
+      </tr>
+      <tr>
+        <td>Gramo</td>
+        <td>g</td>
+        <td>1 g</td>
+        <td>Peso de un clip</td>
+      </tr>
+      <tr>
+        <td>Decigramo</td>
+        <td>dg</td>
+        <td>0.1 g</td>
+        <td>Dosis pequeñas en laboratorio</td>
+      </tr>
+      <tr>
+        <td>Centigramo</td>
+        <td>cg</td>
+        <td>0.01 g</td>
+        <td>Peso de una miga de pan</td>
+      </tr>
+      <tr>
+        <td>Miligramo</td>
+        <td>mg</td>
+        <td>0.001 g</td>
+        <td>Un medicamento (pastilla)</td>
+      </tr>
+      <tr>
+        <td>Microgramo</td>
+        <td>µg</td>
+        <td>0.000001 g</td>
+        <td>Dosis de vitaminas</td>
+      </tr>
+    </tbody>
+  </table></p>
+        <div class="example">
+          <strong>Ejemplo:</strong> Convierte 2.5 kg a gramos.<br>
+          2.5 × 1000 = <strong>2500 g</strong>.
+        </div>
+      </section>
+
+      <section id="volumen" class="card">
+        <h2>Volumen</h2>
+        <p><strong>Definición:</strong>En física, el volumen es la cantidad de espacio tridimensional (largo, ancho y alto) que ocupa un cuerpo o una sustancia. Su unidad en el Sistema Internacional (SI) es el metro cúbico (m³)<em>metro cúbico (m³)</em>, aunque se usan otras unidades como el litro (L) para líquidos y el centímetro cúbico (cm³) o mililitro (mL) para volúmenes más pequeños..</p>
+        <p><strong>Relaciones:</strong> 
+         <table>
+    <caption>Unidades de volumen expresadas en litros</caption>
+    <thead>
+      <tr>
+        <th>Unidad</th>
+        <th>Símbolo</th>
+        <th>Equivalencia en litros</th>
+        <th>Ejemplo de uso</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Kilolitro</td>
+        <td>kL</td>
+        <td>1 000 L</td>
+        <td>Depósitos de agua en edificios</td>
+      </tr>
+      <tr>
+        <td>Hectolitro</td>
+        <td>hL</td>
+        <td>100 L</td>
+        <td>Barriles de cerveza (~1 hL)</td>
+      </tr>
+      <tr>
+        <td>Decalitro</td>
+        <td>daL</td>
+        <td>10 L</td>
+        <td>Garrafas grandes de vino</td>
+      </tr>
+      <tr>
+        <td>Litro</td>
+        <td>L</td>
+        <td>1 L</td>
+        <td>Botella de agua</td>
+      </tr>
+      <tr>
+        <td>Decilitro</td>
+        <td>dL</td>
+        <td>0.1 L</td>
+        <td>Medición en recetas (~1/2 taza)</td>
+      </tr>
+      <tr>
+        <td>Centilitro</td>
+        <td>cL</td>
+        <td>0.01 L</td>
+        <td>Una copa de vino ≈ 15 cL</td>
+      </tr>
+      <tr>
+        <td>Mililitro</td>
+        <td>mL</td>
+        <td>0.001 L</td>
+        <td>Medicamentos líquidos</td>
+      </tr>
+      <tr>
+        <td>Microlitro</td>
+        <td>µL</td>
+        <td>0.000001 L</td>
+        <td>Laboratorio de biología</td>
+      </tr>
+    </tbody>
+  </table></p>
+        <div class="example">
+          <strong>Ejemplo:</strong> Convierte 3 m³ a litros.<br>
+          3 × 1000 = <strong>3000 L</strong>.
+        </div>
+      </section>
+
+      <section id="tiempo" class="card">
+        <h2>Tiempo</h2>
+        <p><strong>Definición:</strong>En física, el tiempo es una magnitud fundamental que se utiliza para medir la duración y ordenar los sucesos en una secuencia de pasado, presente y futuro. Su unidad en el Sistema Internacional (SI) es el <em>segundo (s)</em>, y se mide con un reloj.</p>
+        <p><strong>Relaciones:</strong>  <table>
+    <tr>
+      <th>Unidad</th>
+      <th>Símbolo</th>
+      <th>Equivalencia</th>
+    </tr>
+    <tr>
+      <td>Segundo</td>
+      <td>s</td>
+      <td>Unidad base del SI</td>
+    </tr>
+    <tr>
+      <td>Minuto</td>
+      <td>min</td>
+      <td>1 min = 60 s</td>
+    </tr>
+    <tr>
+      <td>Hora</td>
+      <td>h</td>
+      <td>1 h = 60 min = 3600 s</td>
+    </tr>
+    <tr>
+      <td>Día</td>
+      <td>d</td>
+      <td>1 d = 24 h = 86 400 s</td>
+    </tr>
+    <tr>
+      <td>Semana</td>
+      <td>sem</td>
+      <td>1 sem = 7 d</td>
+    </tr>
+    <tr>
+      <td>Mes</td>
+      <td>mes</td>
+      <td>≈ 30 d (promedio)</td>
+    </tr>
+    <tr>
+      <td>Año</td>
+      <td>a</td>
+      <td>1 a = 365 d (≈ 31 536 000 s)</td>
+    </tr>
+  </table></p>
+        <div class="example">
+          <strong>Ejemplo:</strong> Convierte 2 horas a segundos.<br>
+          2 × 3600 = <strong>7200 s</strong>.
+        </div>
+      </section>
+
+      <section id="temperatura" class="card">
+        <h2>Temperatura</h2>
+        <p><strong>Definición:</strong> La temperatura es una magnitud referida a la noción de calor medible mediante un termómetro. En física, se define como una magnitud escalar relacionada con la energía interna de un sistema termodinámico, definida por el principio cero de la termodinámica.</p>
+        <p><strong>Conversión:</strong>  <table>
+    <caption>Unidades de Temperatura y sus Equivalencias</caption>
+    <thead>
+      <tr>
+        <th>Unidad</th>
+        <th>Símbolo</th>
+        <th>Relación con otras escalas</th>
+        <th>Ejemplo de referencia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Kelvin</td>
+        <td>K</td>
+        <td>T(K) = T(°C) + 273.15</td>
+        <td>0 K = -273.15 °C (cero absoluto)</td>
+      </tr>
+      <tr>
+        <td>Celsius</td>
+        <td>°C</td>
+        <td>T(°C) = T(K) - 273.15<br>T(°C) = (T(°F) - 32) × 5/9</td>
+        <td>0 °C = punto de congelación del agua</td>
+      </tr>
+      <tr>
+        <td>Fahrenheit</td>
+        <td>°F</td>
+        <td>T(°F) = (T(°C) × 9/5) + 32</td>
+        <td>32 °F = 0 °C (punto de congelación del agua)</td>
+      </tr>
+    </tbody>
+  </table></p>
+        <div class="example">
+          <strong>Ejemplo:</strong> Convierte 25 °C a K.<br>
+          25 + 273.15 = <strong>298.15 K</strong>.
+        </div>
+      </section>
+
+      <section id="longitud" class="card">
+        <h2>Longitud</h2>
+        <p><strong>Definición:</strong> En física, la longitud se refiere a la medida de la extensión o distancia entre dos puntos en el espacio. Es una magnitud escalar fundamental que se utiliza para describir dimensiones en diversos contextos, desde partículas subatómicas hasta dimensiones cósmicas. Además, la longitud es esencial para calcular la velocidad y la aceleración de un objeto en movimiento.</p>
+        <p><strong>Relaciones:</strong>  <table>
+    <caption>Unidades de longitud expresadas en metros</caption>
+    <thead>
+      <tr>
+        <th>Unidad</th>
+        <th>Símbolo</th>
+        <th>Equivalencia en metros</th>
+        <th>Ejemplo de uso</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Kilómetro</td>
+        <td>km</td>
+        <td>1 000 m</td>
+        <td>Distancia entre ciudades cercanas</td>
+      </tr>
+      <tr>
+        <td>Hectómetro</td>
+        <td>hm</td>
+        <td>100 m</td>
+        <td>Un campo de fútbol mide ~1 hm</td>
+      </tr>
+      <tr>
+        <td>Decámetro</td>
+        <td>dam</td>
+        <td>10 m</td>
+        <td>Altura de un edificio pequeño</td>
+      </tr>
+      <tr>
+        <td>Metro</td>
+        <td>m</td>
+        <td>1 m</td>
+        <td>Unidad base del SI, altura promedio de un niño de 4 años ≈ 1 m</td>
+      </tr>
+      <tr>
+        <td>Decímetro</td>
+        <td>dm</td>
+        <td>0.1 m</td>
+        <td>Longitud de un lápiz corto</td>
+      </tr>
+      <tr>
+        <td>Centímetro</td>
+        <td>cm</td>
+        <td>0.01 m</td>
+        <td>Ancho de una moneda</td>
+      </tr>
+      <tr>
+        <td>Milímetro</td>
+        <td>mm</td>
+        <td>0.001 m</td>
+        <td>Grosor de una tarjeta de crédito</td>
+      </tr>
+      <tr>
+        <td>Micrómetro</td>
+        <td>µm</td>
+        <td>0.000001 m</td>
+        <td>Medición de bacterias</td>
+      </tr>
+      <tr>
+        <td>Nanómetro</td>
+        <td>nm</td>
+        <td>0.000000001 m</td>
+        <td>Longitud de onda de la luz</td>
+      </tr>
+    </tbody>
+  </table></p>
+        <div class="example">
+          <strong>Ejemplo:</strong> Convierte 3.5 km a metros.<br>
+          3.5 × 1000 = <strong>3500 m</strong>
+        </div>
+      </section>
+
+      <section id="actividades" class="card">
+        <h2>Actividades</h2>
+        <ol>
+          <li>Convierte 4500 g a kilogramos.</li>
+          <li>Convierte 0.75 L a mililitros.</li>
+          <li>Convierte 5 días a segundos.</li>
+          <li>Convierte 100 °F a °C.</li>
+          <li>Convierte 250 cm a metros.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <p>OVA – Conversión de Unidades | Física Básica</p>
+    </footer>
+  </div>
+</body>
+</html>
+
